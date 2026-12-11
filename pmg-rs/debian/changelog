@@ -1,3 +1,9 @@
+libpmg-rs-perl (0.8.6) trixie; urgency=medium
+
+  * rebuild with perlmod 0.15
+
+ -- Proxmox Support Team <support@proxmox.com>  Fri, 11 Dec 2026 14:08:32 +0100
+
 libpmg-rs-perl (0.8.5) trixie; urgency=medium
 
   * apt: history: tell whether a transaction without end time is still running
