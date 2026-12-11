@@ -1,3 +1,9 @@
+libpve-rs-perl (0.16.9) trixie; urgency=medium
+
+  * rebuild with perlmod 0.15
+
+ -- Proxmox Support Team <support@proxmox.com>  Fri, 11 Dec 2026 14:08:53 +0100
+
 libpve-rs-perl (0.16.8) trixie; urgency=medium
 
   * add Ceph Umbrella as newly available standard repository.
