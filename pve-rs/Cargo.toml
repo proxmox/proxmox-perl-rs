@@ -28,7 +28,7 @@ serde_json = "1.0"
 tracing = "0.1.37"
 url = "2"
 
-perlmod = { version = "0.14", features = ["exporter"] }
+perlmod = { version = "0.15", features = ["exporter"] }
 
 proxmox-access-log = { version = "0.1.1", features = ["query"] }
 proxmox-apt = { version = "1.0.2", features = ["cache"] }
